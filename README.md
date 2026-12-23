@@ -5,12 +5,12 @@
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=7AA2F7&center=true&vCenter=true&repeat=true&width=760&height=48&lines=Hi%2C+I'm+Muhammad+Rakib+%F0%9F%91%8B;Full-Stack+Developer+%7C+AI+%26+SaaS;Next.js+%C2%B7+NestJS+%C2%B7+FastAPI+%C2%B7+Claude+API;Building+multi-tenant+SaaS+%26+agentic+AI+products;Turning+ideas+into+production-grade+software+%F0%9F%9A%80" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=7AA2F7&center=true&vCenter=true&repeat=true&width=760&height=48&lines=Hi%2C+I'm+Md.+Rakib+%F0%9F%91%8B;Full-Stack+Developer+%7C+AI+%26+SaaS;Next.js+%C2%B7+NestJS+%C2%B7+FastAPI+%C2%B7+Claude+API;Building+multi-tenant+SaaS+%26+agentic+AI+products;Turning+ideas+into+production-grade+software+%F0%9F%9A%80" alt="Typing SVG" /></a>
 </p>
 
 <p align="center">
-  <a href="https://devrakib.com/"><img src="https://img.shields.io/badge/Portfolio-devrakib.com-7aa2f7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/muhammad-rakib2299/"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-Muhammad%20Rakib-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.devrakib.com/"><img src="https://img.shields.io/badge/Portfolio-devrakib.com-7aa2f7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/muhammad-rakib2299/"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-Md.%20Rakib-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:muhammadrakib2299@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/muhammadrakib2299?tab=followers"><img src="https://img.shields.io/github/followers/muhammadrakib2299?style=for-the-badge&logo=github&label=Followers&color=181717" alt="GitHub followers" /></a>
   <img src="https://komarev.com/ghpvc/?username=muhammadrakib2299&style=for-the-badge&color=bb9af7&label=Profile+Views" alt="Profile views" />
@@ -21,7 +21,7 @@
 <!-- ───────────────────────────── ABOUT ───────────────────────────── -->
 ## 👨‍💻 About Me
 
-I'm **Muhammad Rakib** — a full-stack engineer from **Dhaka, Bangladesh 🇧🇩** who builds production-shaped SaaS products and AI-powered systems end to end: from database schema and API design to React/Next.js front-ends, background workers, Docker deployments and the LLM/agent layer on top.
+I'm **Md. Rakib** — a full-stack engineer from **Dhaka, Bangladesh 🇧🇩** who builds production-shaped SaaS products and AI-powered systems end to end: from database schema and API design to React/Next.js front-ends, background workers, Docker deployments and the LLM/agent layer on top.
 
 - 🏢 **Full-Stack Engineer @ [Combosoft Ltd](https://github.com/Combosoft-Ltd)** — building **[WMS360](https://wms360.co.uk)**, a multichannel warehouse-management platform for UK eCommerce sellers
 - 🚀 Currently building **[ClinicPilot](https://github.com/muhammadrakib2299/clinicpilot)** — a multi-tenant control plane for healthcare AI agents (Claude tool-use · n8n · FHIR)
@@ -170,7 +170,7 @@ I'm **Muhammad Rakib** — a full-stack engineer from **Dhaka, Bangladesh 🇧�
 | **[ClinicPilot](https://github.com/muhammadrakib2299/clinicpilot)** | Multi-tenant SaaS control plane to deploy, orchestrate & monitor healthcare AI agents — Claude tool-use, n8n workflows, FHIR/EHR, RBAC + audit trail | React · NestJS · FastAPI · Postgres · Turborepo |
 | **[AgentFleet](https://github.com/muhammadrakib2299/AgentFleet)** | Multi-agent orchestration platform — visual agent design, agent-to-agent handoffs, durable jobs, live trace viewer with cost/eval metrics | Python · FastAPI · Postgres · React |
 | **[VerifyAI](https://github.com/muhammadrakib2299/VerifyAI-fake-news-detector)** | Fake-news detector — 7-signal pipeline, fine-tuned RoBERTa (97%+ acc. on 80K+ articles), source credibility, fact-check API, LIME + Claude explanations, 12 languages | Next.js · FastAPI · Transformers |
-| **[MalVis](https://github.com/muhammadrakib2299/MalVis)** | Explainable malware detection dashboard (PE files) — RF vs XGBoost, SHAP/LIME, adversarial what-ifs; companion to a published research paper | Python · FastAPI · React |
+| **[MalVis](https://github.com/muhammadrakib2299/MalVis)** | Explainable malware detection dashboard (PE files) — RF vs XGBoost, SHAP/LIME, adversarial what-ifs | Python · FastAPI · React |
 | **[BanglaHealth-AI](https://github.com/muhammadrakib2299/BanglaHealth-AI)** | Explainable risk stratification (diabetes & heart disease) for low-resource clinics — SHAP explanations, what-if analysis | Scikit-learn · FastAPI · Streamlit · Docker |
 | **[BanglaHealth HMS + AI](https://github.com/muhammadrakib2299/BanglaHealth-HMS-AI-Dashboard)** | Smart hospital management system with AI clinical decision support and X-ray pneumonia detection | Next.js · FastAPI · Postgres |
 | **[PneumoScan](https://github.com/muhammadrakib2299/PneumoScan)** | Multi-class pneumonia detection from chest X-rays — 5 CNN backbones + ensemble, Grad-CAM/LIME, Gradio demo, TFLite export | TensorFlow · Keras |
@@ -236,7 +236,7 @@ I'm **Muhammad Rakib** — a full-stack engineer from **Dhaka, Bangladesh 🇧�
 </p>
 
 <p align="center">
-  <a href="https://devrakib.com/"><img src="https://img.shields.io/badge/Portfolio-devrakib.com-7aa2f7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.devrakib.com/"><img src="https://img.shields.io/badge/Portfolio-devrakib.com-7aa2f7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/muhammad-rakib2299/"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:muhammadrakib2299@gmail.com"><img src="https://img.shields.io/badge/Gmail-muhammadrakib2299-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
   <a href="https://github.com/muhammadrakib2299"><img src="https://img.shields.io/badge/GitHub-muhammadrakib2299-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
